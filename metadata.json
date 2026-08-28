@@ -1,0 +1,10 @@
+{
+  "name": "Remix BDFL Finance Management System",
+  "description": "Bharat Digital Finance Limited - Enterprise Microfinance, Loan Lifecycle \u0026 Collection Management System",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
